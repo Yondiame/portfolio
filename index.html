@@ -59,10 +59,12 @@
                         fintech, and startups across Ghana and Nigeria.
                     </p>
                     <p>
-                        These days, I'm running tech at <strong>DMB Technology Solutions</strong>, building 
-                        <strong>Transparency Hub Network</strong> from the ground up, and doing contract work for 
-                        AI startups. I'm always interested in opportunities where I can ship meaningful products — 
-                        especially in AI/ML.
+                        These days, I'm running tech at <strong>DMB Technology Solutions</strong>, building
+                        <strong>Transparency Hub Network</strong> from the ground up, and doing contract engineering
+                        for AI startups — from an insurance decision-support engine (<strong>Comfy AI</strong>) to an
+                        AI user-research platform (<strong>User Intuition</strong>) and a Shopify customer-data
+                        platform (<strong>Pen and Paper AI</strong>). I'm always interested in opportunities where I
+                        can ship meaningful products — especially in AI/ML.
                     </p>
                 </div>
                 <div class="skills">
@@ -79,6 +81,9 @@
                         <span class="skill-tag">Docker</span>
                         <span class="skill-tag">Kubernetes</span>
                         <span class="skill-tag">Azure OpenAI</span>
+                        <span class="skill-tag">FastAPI</span>
+                        <span class="skill-tag">PostgreSQL</span>
+                        <span class="skill-tag">RAG</span>
                         <span class="skill-tag">Deep Learning</span>
                         <span class="skill-tag">Power Platform</span>
                     </div>
@@ -126,13 +131,43 @@
                     <div class="timeline-content">
                         <div class="timeline-header">
                             <h3>Contract Engineer</h3>
+                            <span class="company">Comfy AI</span>
+                        </div>
+                        <span class="timeline-date">Apr 2026 - Present</span>
+                        <ul class="timeline-details">
+                            <li>Building a decision-support AI engine for the insurance ecosystem — insurer-side placement, reinsurer offer analysis, and regulator insights</li>
+                            <li>Multi-provider LLM service (Claude / GPT / Gemini with automatic fallback), strict per-tenant data isolation, and hash-chained, regulator-grade audit logging</li>
+                            <li>Python / FastAPI backend with RAG, async SQLAlchemy, Redis, and OpenTelemetry; containerized deployment</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <h3>Contract Engineer</h3>
+                            <span class="company"><a href="https://www.userintuition.ai" target="_blank" rel="noopener">User Intuition</a></span>
+                        </div>
+                        <span class="timeline-date">Aug 2025 - Present</span>
+                        <ul class="timeline-details">
+                            <li>AI-powered user research platform running automated, AI-moderated voice interviews at scale, with 1–10 auto-scoring of every conversation</li>
+                            <li>Built an owned, cross-study participant panel — identity, reusable profiles, SMS recruiting (Twilio), and score-based incentive payouts — to cut dependence on third-party panels</li>
+                            <li>Shipped Stripe billing and Shopify integrations on a FastAPI + Supabase/Postgres backend with a React frontend; equity stakeholder</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <h3>Contract Engineer</h3>
                             <span class="company">Pen and Paper AI</span>
                         </div>
                         <span class="timeline-date">Jun 2025 - Present</span>
                         <ul class="timeline-details">
-                            <li>Building customer data platform for Shopify brands</li>
-                            <li>AI-powered analytics and customer insights</li>
-                            <li>Equity stakeholder with stock options</li>
+                            <li>Building a customer data platform (CDP) for Shopify brands — unifying event, identity, and order data into a single customer view</li>
+                            <li>AI-powered analytics and customer insights layered on top of the data pipeline</li>
+                            <li>Contributing across data infrastructure and integrations as an equity stakeholder with stock options</li>
                         </ul>
                     </div>
                 </div>
@@ -260,6 +295,56 @@
         <div class="container">
             <h2 class="section-title">Projects</h2>
             <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3>Comfy Insurance Intelligence Engine</h3>
+                        <span class="project-role">Comfy AI · Contract</span>
+                    </div>
+                    <p class="project-description">
+                        Decision-support AI for the insurance ecosystem — insurer placement, reinsurer
+                        offer analysis, and regulator insights — behind a multi-provider LLM service with
+                        per-tenant isolation and hash-chained, auditable output.
+                    </p>
+                    <div class="project-tags">
+                        <span>FastAPI</span>
+                        <span>Multi-LLM</span>
+                        <span>RAG</span>
+                        <span>Python</span>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3><a href="https://www.userintuition.ai" target="_blank" rel="noopener">User Intuition ↗</a></h3>
+                        <span class="project-role">Contract · Equity</span>
+                    </div>
+                    <p class="project-description">
+                        AI-powered user research platform that runs automated voice interviews and
+                        auto-scores them 1–10. Built the owned participant panel: cross-study identity,
+                        reusable profiles, SMS recruiting, and score-based payouts.
+                    </p>
+                    <div class="project-tags">
+                        <span>FastAPI</span>
+                        <span>Supabase/Postgres</span>
+                        <span>React</span>
+                        <span>Voice AI</span>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3>Pen and Paper AI</h3>
+                        <span class="project-role">Contract · Equity</span>
+                    </div>
+                    <p class="project-description">
+                        Customer data platform for Shopify brands — unifying event, identity, and order
+                        data into a single customer view, with AI-powered analytics and insights on top.
+                    </p>
+                    <div class="project-tags">
+                        <span>CDP</span>
+                        <span>Shopify</span>
+                        <span>Data Engineering</span>
+                        <span>AI Analytics</span>
+                    </div>
+                </div>
                 <div class="project-card">
                     <div class="project-header">
                         <h3>Heritage AI</h3>

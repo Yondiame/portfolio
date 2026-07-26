@@ -485,6 +485,14 @@ a:hover {
     font-weight: 600;
 }
 
+.project-header h3 a {
+    color: inherit;
+}
+
+.project-header h3 a:hover {
+    color: var(--color-primary);
+}
+
 .project-role {
     color: var(--color-accent);
     font-size: 12px;
