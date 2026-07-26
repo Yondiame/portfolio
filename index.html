@@ -84,8 +84,11 @@
                         <span class="skill-tag">FastAPI</span>
                         <span class="skill-tag">PostgreSQL</span>
                         <span class="skill-tag">RAG</span>
+                        <span class="skill-tag">GraphQL</span>
+                        <span class="skill-tag">Azure Data Factory</span>
                         <span class="skill-tag">Deep Learning</span>
                         <span class="skill-tag">Power Platform</span>
+                        <span class="skill-tag">Blue Prism</span>
                     </div>
                 </div>
             </div>
@@ -118,7 +121,7 @@
                             <h3>CTO</h3>
                             <span class="company">DMB Technology Solutions</span>
                         </div>
-                        <span class="timeline-date">Present</span>
+                        <span class="timeline-date">Oct 2023 - Present</span>
                         <ul class="timeline-details">
                             <li>Leading technology strategy for real estate smart technologies</li>
                             <li>Smart city solutions and IT infrastructure development</li>
@@ -130,14 +133,21 @@
                     <div class="timeline-marker"></div>
                     <div class="timeline-content">
                         <div class="timeline-header">
-                            <h3>Contract Engineer</h3>
+                            <h3>AI Engineer</h3>
                             <span class="company">Comfy AI</span>
                         </div>
                         <span class="timeline-date">Apr 2026 - Present</span>
+                        <p class="timeline-summary">
+                            Owned the AI engine for Comfy's Insurance Intelligence Engine — decision-support AI over insurer, reinsurer and broker workflows, built to stand up to regulatory scrutiny — delivered as a standalone service consumed by the platform's frontend and backend teams.
+                        </p>
                         <ul class="timeline-details">
-                            <li>Building a decision-support AI engine for the insurance ecosystem — insurer-side placement, reinsurer offer analysis, and regulator insights</li>
-                            <li>Multi-provider LLM service (Claude / GPT / Gemini with automatic fallback), strict per-tenant data isolation, and hash-chained, regulator-grade audit logging</li>
-                            <li>Python / FastAPI backend with RAG, async SQLAlchemy, Redis, and OpenTelemetry; containerized deployment</li>
+                            <li>Designed and built the engine: Python 3.12, FastAPI, Pydantic v2, async SQLAlchemy over MySQL and Postgres/pgvector, ~100 modules with a matched unit + contract test suite (~400 tests) and CI-gated lint/type checks</li>
+                            <li>Built a provider-agnostic LLM layer (Claude / GPT / Gemini behind one adapter) with routing, automatic fallback, and per-call token and cost metering</li>
+                            <li>Enforced strict multi-tenant data isolation in code — every DB query, retrieval call and session read is scoped to a single tenant — plus a no-fabrication policy scanner that rejects ungrounded output instead of letting the model guess</li>
+                            <li>Implemented regulator-grade auditability: an append-only, hash-chained audit record for every call, a versioned prompt registry with SME sign-off and rollback, and server-enforced disclaimers</li>
+                            <li>Built retrieval and document ingestion over PDF/DOCX/XLSX/PPTX with OCR fallback, citation tracking, and prompt-injection guarding</li>
+                            <li>Defined the HTTP contract the frontend and platform backends integrate against, and added role- and jurisdiction-aware access scoping across insurer, reinsurer and broker tenants</li>
+                            <li>Wrote the operational documentation the client runs on — ADRs, UAT sign-off checklist, and runbooks for disaster recovery, provider outage, prompt rollback and regulator inquiry</li>
                         </ul>
                     </div>
                 </div>
@@ -145,14 +155,21 @@
                     <div class="timeline-marker"></div>
                     <div class="timeline-content">
                         <div class="timeline-header">
-                            <h3>Contract Engineer</h3>
+                            <h3>Technical Lead</h3>
                             <span class="company"><a href="https://www.userintuition.ai" target="_blank" rel="noopener">User Intuition</a></span>
                         </div>
                         <span class="timeline-date">Aug 2025 - Present</span>
+                        <p class="timeline-summary">
+                            Technical lead for an AI-powered customer research platform that runs automated voice interviews at scale and turns them into actionable insight for product and research teams. Own end-to-end architecture and delivery across a full-stack codebase spanning multiple repositories — Python/FastAPI backend, React/TypeScript frontend, Shopify app, and a public API/MCP integration surface — on Supabase, Clerk, Stripe, Railway, and Vercel.
+                        </p>
                         <ul class="timeline-details">
-                            <li>AI-powered user research platform running automated, AI-moderated voice interviews at scale, with 1–10 auto-scoring of every conversation</li>
-                            <li>Built an owned, cross-study participant panel — identity, reusable profiles, SMS recruiting (Twilio), and score-based incentive payouts — to cut dependence on third-party panels</li>
-                            <li>Shipped Stripe billing and Shopify integrations on a FastAPI + Supabase/Postgres backend with a React frontend; equity stakeholder</li>
+                            <li>Architected the real-time, multilingual voice interview pipeline — live call orchestration and speech-to-text across 11 languages — that has handled 10,000+ participant sessions and 2,700+ completed AI interviews (280+ hours of recorded conversation) across 470+ customer studies this year</li>
+                            <li>Built the screening and qualification engine that funnels 10K+ respondent sessions down to qualified interviews, plus panel recruiting, cross-study invites, and automated third-party panel reconciliation</li>
+                            <li>Grew platform reach to 320+ organizations and 440+ users on a multi-tenant, white-labeled architecture (3 branded deployments)</li>
+                            <li>Led the LLM-powered analysis and reporting layer ("intelligence hub") — per-call analysis digests and file-store-backed dashboard report generation</li>
+                            <li>Designed the Stripe billing and wallet system — deposit finalization, held/captured payments, and reward payouts</li>
+                            <li>Hardened platform reliability with a durable background-job queue that survives deploys, scheduled cron workflows, and centralized error alerting</li>
+                            <li>Exposed a public API and MCP surface mirroring the internal platform, with allowlisted projection and account-scoped webhooks</li>
                         </ul>
                     </div>
                 </div>
@@ -160,14 +177,21 @@
                     <div class="timeline-marker"></div>
                     <div class="timeline-content">
                         <div class="timeline-header">
-                            <h3>Contract Engineer</h3>
+                            <h3>Lead Engineer</h3>
                             <span class="company">Pen and Paper AI</span>
                         </div>
-                        <span class="timeline-date">Jun 2025 - Present</span>
+                        <span class="timeline-date">Jun 2025 - Oct 2025</span>
+                        <p class="timeline-summary">
+                            Joined Pen and Paper to take the product from a founder-built MVP to a production system real customers could rely on. Working directly with a non-technical founder, I translated the product vision into a technical roadmap and architecture, then built and shipped it as the sole engineering owner — data infrastructure, backend, frontend, and deployment. The platform is a multi-tenant customer data and marketing analytics product that unifies e-commerce brands' advertising, email, and storefront data into a single warehouse and turns it into acquisition, retention, and experience insights.
+                        </p>
                         <ul class="timeline-details">
-                            <li>Building a customer data platform (CDP) for Shopify brands — unifying event, identity, and order data into a single customer view</li>
-                            <li>AI-powered analytics and customer insights layered on top of the data pipeline</li>
-                            <li>Contributing across data infrastructure and integrations as an equity stakeholder with stock options</li>
+                            <li><strong>Technical partnership with the founder</strong> — act as the technical counterpart to a non-technical founder: turn product goals into scoped, sequenced engineering work, make the build-vs-buy and platform decisions, and communicate trade-offs, risk, and timelines in plain terms so the founder can make informed calls</li>
+                            <li><strong>MVP &rarr; production hardening</strong> — re-architected the prototype into a maintainable TypeScript monorepo (React 19/Vite/Tailwind client, Node serverless API on Vercel, shared type layer, Supabase/Postgres), and added what a real product needs: proper tenant isolation, staged environments, versioned database migrations, structured logging, and automated test coverage</li>
+                            <li><strong>Data pipeline &amp; integrations</strong> — designed and built the ETL and event-streaming layer syncing Meta Ads, Google Ads, Klaviyo, Shopify, and Stripe, including OAuth flows, HMAC-signed webhooks, scheduled sync jobs, and server-side Conversions API forwarding back to ad and email platforms</li>
+                            <li><strong>Automated customer onboarding</strong> — replaced manual setup with infrastructure-as-code: each new merchant's CDP pipeline (RudderStack sources, destinations, and transformations) is provisioned via Terraform through an internal API, with data isolated in a per-tenant Postgres namespace — so onboarding a customer doesn't require an engineer</li>
+                            <li><strong>Identity resolution</strong> — built the anonymous-to-known user stitching that links pre-signup browsing to customer records, running on scheduled jobs across staging and production, and tuned it for throughput as data volume grew</li>
+                            <li><strong>Analytics product</strong> — built the customer-facing dashboards: acquisition, retention and experience views, ROAS and funnel reporting, campaign and Klaviyo flow performance, and product-level insights</li>
+                            <li><strong>Delivery &amp; reliability</strong> — own CI/CD end to end: preview and production deploys, staged database rollouts, cron-driven syncs, and unit plus Playwright end-to-end test suites — so releases are routine rather than risky</li>
                         </ul>
                     </div>
                 </div>
@@ -180,9 +204,11 @@
                         </div>
                         <span class="timeline-date">May 2022 - July 2024</span>
                         <ul class="timeline-details">
-                            <li>Led development of centralized access control system achieving 99% faster access provisioning</li>
-                            <li>Won Microsoft Hackathon 2023 with Heritage AI - an LLM for African heritage data</li>
-                            <li>Built data pipelines using Azure Data Factory, Synapse, and Spark</li>
+                            <li>Led development of a centralized access control system — bolstering security and auditing while cutting time-to-access by 99%; earned a promotion</li>
+                            <li>Partnered with the S360 data-privacy tooling team to optimize long-running GDPR DSR jobs, reducing runtimes from 4+ days to 16 hours</li>
+                            <li>Built a standardized, GDPR-compliant data deduplication framework adopted across the portfolio and downstream teams, improving metric accuracy and customer trust</li>
+                            <li>Won Microsoft Hackathon 2023 (Local Winner) with Heritage AI — an LLM for African heritage data</li>
+                            <li>Built data pipelines with Azure Data Factory, Synapse, and Spark; initiated open-sourcing of an internal tool for the wider developer community</li>
                         </ul>
                     </div>
                 </div>
@@ -195,9 +221,9 @@
                         </div>
                         <span class="timeline-date">Nov 2020 - Apr 2022</span>
                         <ul class="timeline-details">
-                            <li>Led engineering team that secured $70k seed funding</li>
-                            <li>Achieved 50% merchant growth through platform improvements</li>
-                            <li>Implemented RPA solutions using Blue Prism and Power Platform</li>
+                            <li>Led engineering on the NTISA Retail Management System (SaaS) — helping secure the company's first $70k seed round and 50% growth in merchant sign-ups</li>
+                            <li>Built RPA and low-code reconciliation tools (Blue Prism, Power Platform, Python) that automated transaction reconciliation for financial institutions</li>
+                            <li>Automated debit/credit card creation workflows for banking clients</li>
                         </ul>
                     </div>
                 </div>
@@ -210,7 +236,8 @@
                         </div>
                         <span class="timeline-date">Apr 2020 - Oct 2020</span>
                         <ul class="timeline-details">
-                            <li>Developed web applications for startup clients</li>
+                            <li>Built a biometric-based government pension management system that streamlined registration and verification, increasing the company's average contract value</li>
+                            <li>Led a team of 7 developers building a SkillShare-style e-learning platform</li>
                             <li>Full-stack development with PHP/Laravel and JavaScript</li>
                         </ul>
                     </div>
@@ -224,8 +251,8 @@
                         </div>
                         <span class="timeline-date">Dec 2017 - Apr 2019</span>
                         <ul class="timeline-details">
-                            <li>Built financial software solutions for advisory clients</li>
-                            <li>Worked on banking and finance applications</li>
+                            <li>Built and maintained a workflow tracking system that improved performance evaluation, transparency, and task-completion efficiency</li>
+                            <li>Team-based full-stack development for advisory and finance clients</li>
                         </ul>
                     </div>
                 </div>
@@ -298,51 +325,55 @@
                 <div class="project-card">
                     <div class="project-header">
                         <h3>Comfy Insurance Intelligence Engine</h3>
-                        <span class="project-role">Comfy AI · Contract</span>
+                        <span class="project-role">Comfy AI · AI Engineer</span>
                     </div>
                     <p class="project-description">
-                        Decision-support AI for the insurance ecosystem — insurer placement, reinsurer
-                        offer analysis, and regulator insights — behind a multi-provider LLM service with
-                        per-tenant isolation and hash-chained, auditable output.
+                        Decision-support AI over insurer, reinsurer and broker workflows, built to
+                        withstand regulatory scrutiny. Owned the engine end-to-end — a provider-agnostic
+                        LLM layer, strict multi-tenant isolation, and append-only hash-chained audit
+                        records — as a ~100-module Python service with ~400 tests.
                     </p>
                     <div class="project-tags">
                         <span>FastAPI</span>
                         <span>Multi-LLM</span>
                         <span>RAG</span>
-                        <span>Python</span>
+                        <span>pgvector</span>
                     </div>
                 </div>
                 <div class="project-card">
                     <div class="project-header">
                         <h3><a href="https://www.userintuition.ai" target="_blank" rel="noopener">User Intuition ↗</a></h3>
-                        <span class="project-role">Contract · Equity</span>
+                        <span class="project-role">Technical Lead</span>
                     </div>
                     <p class="project-description">
-                        AI-powered user research platform that runs automated voice interviews and
-                        auto-scores them 1–10. Built the owned participant panel: cross-study identity,
-                        reusable profiles, SMS recruiting, and score-based payouts.
+                        AI customer-research platform that runs automated voice interviews at scale.
+                        Architected the real-time, multilingual (11-language) interview pipeline —
+                        2,700+ AI interviews across 470+ studies for 320+ organizations — plus the
+                        LLM analysis layer, Stripe billing, and a public API/MCP surface.
                     </p>
                     <div class="project-tags">
                         <span>FastAPI</span>
-                        <span>Supabase/Postgres</span>
-                        <span>React</span>
+                        <span>React/TS</span>
                         <span>Voice AI</span>
+                        <span>MCP</span>
                     </div>
                 </div>
                 <div class="project-card">
                     <div class="project-header">
                         <h3>Pen and Paper AI</h3>
-                        <span class="project-role">Contract · Equity</span>
+                        <span class="project-role">Lead Engineer</span>
                     </div>
                     <p class="project-description">
-                        Customer data platform for Shopify brands — unifying event, identity, and order
-                        data into a single customer view, with AI-powered analytics and insights on top.
+                        Brought in to take a non-technical founder's MVP to production — a multi-tenant
+                        customer data platform unifying Shopify, Meta, Google, Klaviyo, and Stripe data,
+                        with automated per-customer provisioning (Terraform), identity resolution, and
+                        analytics dashboards.
                     </p>
                     <div class="project-tags">
                         <span>CDP</span>
-                        <span>Shopify</span>
-                        <span>Data Engineering</span>
-                        <span>AI Analytics</span>
+                        <span>TypeScript</span>
+                        <span>Terraform</span>
+                        <span>RudderStack</span>
                     </div>
                 </div>
                 <div class="project-card">
@@ -373,6 +404,38 @@
                         <span>LLM</span>
                         <span>NLP</span>
                         <span>Deep Learning</span>
+                        <span>Python</span>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3>Fraud Detection Models</h3>
+                        <span class="project-role">MSc, University of Leeds</span>
+                    </div>
+                    <p class="project-description">
+                        Insurance fraud model reaching 90% balanced accuracy (Random Forest vs. KNN
+                        comparison), plus an e-commerce fraud model (SVM with RBF kernel + neural network)
+                        at 83% balanced accuracy despite scarce labelled data.
+                    </p>
+                    <div class="project-tags">
+                        <span>Machine Learning</span>
+                        <span>scikit-learn</span>
+                        <span>Classification</span>
+                        <span>Python</span>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3>Autonomous Navigation (RL)</h3>
+                        <span class="project-role">MSc, University of Leeds</span>
+                    </div>
+                    <p class="project-description">
+                        Reinforcement-learning navigation for a simulated TurtleBot3 in a grid world —
+                        comparing vectorized linear, neural-network, and Monte Carlo methods.
+                    </p>
+                    <div class="project-tags">
+                        <span>Reinforcement Learning</span>
+                        <span>Robotics</span>
                         <span>Python</span>
                     </div>
                 </div>
